@@ -1,0 +1,10 @@
+spring:
+  main:
+    web-application-type: none
+  application:
+    name: webhook-solver
+
+logging:
+  level:
+    com.example.webhook: DEBUG
+    org.springframework.web: INFO
